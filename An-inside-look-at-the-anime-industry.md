@@ -24,5 +24,4 @@ The guide ends with Ikeda’s stories from the making of “Soratobu Yureisen (F
 
 Younger Toei animators, Ikeda provides, such as future Studio Ghibli co-founders Hayao Miyazaki along with Isao Takahata, absorbed affects through not only the events of this violent era, but also the techniques connected with such veteran company directors because Tadashi Imai, Satsuo Yamamoto, Tomu Uchida in addition to Tomotaka Tasaka, who labored on the adjacent Toei facilities. “(They) had the opportunity to view the knowledgeable directors leading their live-action films via a window in the building on the animation studio room, ” Ikeda writes.
 
-Which, In my opinion, is an observation which Wikipedia has yet in order to whirlpool up, one of many which make this particular book worth looking into simply to anyone interested in Japanese individuals animation, from whatever portion of the world. Visit: [www.halodakimakura.com](www.halodakimakura.com)
-
+Which, In my opinion, is an observation which Wikipedia has yet in order to whirlpool up, one of many which make this particular book worth looking into simply to anyone interested in Japanese individuals animation, from whatever portion of the world. Visit: [www.halodakimakura.com](https://www.halodakimakura.com)
